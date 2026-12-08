@@ -55,7 +55,7 @@ footer { border-top:1px solid var(--line); padding:24px 0 40px; color:var(--mute
   <h1>What people are doing with Google's Decisions API</h1>
   <p class="lead">Gemini Decision 1 doesn't write text. It scores yes/no, choice and rubric questions (up to 1,000 per call) over text, images, audio, video and PDFs, and bills zero output tokens. This page collects the use cases people shared on X, starting from <a href="https://x.com/timourxyz/status/2130049568788427189" target="_blank" rel="noopener">timour kosters' post</a> about cleaning up Edge City's 5.8 TB media archive, which ends: “curious what else people are throwing at this!” Every card embeds the original tweet.</p>
   <div class="facts">
-    <div class="fact"><b>20</b>tweets</div>
+    <div class="fact"><b>22</b>tweets</div>
     <div class="fact"><b>6</b>categories</div>
     <div class="fact"><b>$0.10</b>per 1M input tokens, $0 output</div>
     <div class="fact"><b>1,000</b>questions per call</div>
@@ -63,150 +63,164 @@ footer { border-top:1px solid var(--line); padding:24px 0 40px; color:var(--mute
 </div></header>
 <div class="controls"><div class="wrap row">
   <input id="q" type="search" placeholder="Search use cases, e.g. video, routing, PDF" aria-label="Search use cases">
-  <button class="f active" data-cat="all">All <span class="cnt"></span></button><button class="f" data-cat="media">Media &amp; video archives <span class="cnt"></span></button><button class="f" data-cat="vision">Visual inspection &amp; monitoring <span class="cnt"></span></button><button class="f" data-cat="content">Content, design &amp; creative <span class="cnt"></span></button><button class="f" data-cat="routing">Agent routing &amp; orchestration <span class="cnt"></span></button><button class="f" data-cat="docs">Documents, support &amp; business ops <span class="cnt"></span></button><button class="f" data-cat="roundups">Use-case roundups <span class="cnt"></span></button>
+  <button class="f active" data-cat="all">All <span class="cnt"></span></button><button class="f" data-cat="media">Media &amp; video <span class="cnt"></span></button><button class="f" data-cat="vision">Visual inspection &amp; quality <span class="cnt"></span></button><button class="f" data-cat="games">Games &amp; interactive worlds <span class="cnt"></span></button><button class="f" data-cat="content">Content, design &amp; creative <span class="cnt"></span></button><button class="f" data-cat="routing">Agent routing &amp; orchestration <span class="cnt"></span></button><button class="f" data-cat="docs">Support, docs &amp; business ops <span class="cnt"></span></button>
 </div></div>
 <main><div class="wrap">
   <div class="grid" id="grid">
-  <article class="card" data-cat="media" data-search="search a 5.8 tb media archive edge city&#x27;s 5.8 tb of footage (46,000+ videos and photos) gets scored by gemini-decision-1: 160 clips × 9 checks (1,440 visual decisions) pulled the top 7 matches for 1.5¢. pre-tagging all 11,479 videos with ~60 visual tags is estimated at $1–$6. timourxyz media &amp; video archives">
-  <div class="meta"><span class="chip chip-media">Media &amp; video archives</span><span class="kind">Built with it</span></div>
+  <article class="card" data-cat="media" data-search="search a 5.8 tb media archive edge city&#x27;s 5.8 tb of footage (46,000+ videos and photos) gets scored by gemini-decision-1: 160 clips × 9 checks (1,440 visual decisions) pulled the top 7 matches for 1.5¢. pre-tagging all 11,479 videos with ~60 visual tags is estimated at $1–$6. timourxyz media &amp; video">
+  <div class="meta"><span class="chip chip-media">Media &amp; video</span><span class="kind">Built with it</span></div>
   <h3><span class="num">01</span>Search a 5.8 TB media archive</h3>
   <p class="sum">Edge City&#x27;s 5.8 TB of footage (46,000+ videos and photos) gets scored by gemini-decision-1: 160 clips × 9 checks (1,440 visual decisions) pulled the top 7 matches for 1.5¢. Pre-tagging all 11,479 videos with ~60 visual tags is estimated at $1–$6.</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2130049568788427189" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2130049568788427189&amp;dnt=true&amp;theme=light" width="550" height="911" style="height:911px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <div class="embed"><iframe class="tweet-frame" data-id="2130049568788427189" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2130049568788427189&amp;dnt=true&amp;theme=light" width="550" height="911" style="height:911px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
   <a class="src" href="https://x.com/timourxyz/status/2130049568788427189" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="media" data-search="“dark data” as a decision-model pattern replying to timour, rhys says unsearchable “dark data” like old footage is one of the best patterns for decision models. rhyslindmark media &amp; video archives">
-  <div class="meta"><span class="chip chip-media">Media &amp; video archives</span><span class="kind">Idea / planned</span></div>
-  <h3><span class="num">02</span>“Dark data” as a decision-model pattern</h3>
-  <p class="sum">Replying to Timour, Rhys says unsearchable “dark data” like old footage is one of the best patterns for decision models.</p>
-  
-  <div class="embed"><iframe class="tweet-frame" data-id="2130072549384192229" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2130072549384192229&amp;dnt=true&amp;theme=light" width="550" height="1003" style="height:1003px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/RhysLindmark/status/2130072549384192229" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="media" data-search="find archive candidates in a photo vault replying to timour, yuri plans to try it on an immich photo vault to find photos that are candidates for archiving. yurimoreno media &amp; video archives">
-  <div class="meta"><span class="chip chip-media">Media &amp; video archives</span><span class="kind">Idea / planned</span></div>
-  <h3><span class="num">03</span>Find archive candidates in a photo vault</h3>
-  <p class="sum">Replying to Timour, Yuri plans to try it on an Immich photo vault to find photos that are candidates for archiving.</p>
-  
-  <div class="embed"><iframe class="tweet-frame" data-id="2130113209046827489" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2130113209046827489&amp;dnt=true&amp;theme=light" width="550" height="1022" style="height:1022px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/yurimoreno/status/2130113209046827489" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="vision" data-search="delivery photo checks google&#x27;s launch thread: gemini decision 1 scans 100 delivery photos in 4.5 seconds, answering 16 questions per photo (is the box damaged? is it under a porch? delivery quality 0–3? route to a claim review?). google visual inspection &amp; monitoring">
-  <div class="meta"><span class="chip chip-vision">Visual inspection &amp; monitoring</span><span class="kind">From Google</span></div>
-  <h3><span class="num">04</span>Delivery photo checks</h3>
-  <p class="sum">Google&#x27;s launch thread: Gemini Decision 1 scans 100 delivery photos in 4.5 seconds, answering 16 questions per photo (is the box damaged? is it under a porch? delivery quality 0–3? route to a claim review?).</p>
-  
-  <div class="embed"><iframe class="tweet-frame" data-id="2120583972505760016" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2120583972505760016&amp;dnt=true&amp;theme=light" width="550" height="947" style="height:947px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/Google/status/2120583972505760016" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="vision" data-search="four multimodal checks developers run philipp schmid (google): a month in, developers use gemini decision 1 to spot errors in video, inspect defective products in images, score pdfs, and route requests from audio. _philschmid visual inspection &amp; monitoring spot errors in video inspect defective products in images score pdfs route requests from audio">
-  <div class="meta"><span class="chip chip-vision">Visual inspection &amp; monitoring</span><span class="kind">From Google</span></div>
-  <h3><span class="num">05</span>Four multimodal checks developers run</h3>
-  <p class="sum">Philipp Schmid (Google): a month in, developers use Gemini Decision 1 to spot errors in video, inspect defective products in images, score PDFs, and route requests from audio.</p>
-  <ul class="extra"><li>Spot errors in video</li><li>Inspect defective products in images</li><li>Score PDFs</li><li>Route requests from audio</li></ul>
-  <div class="embed"><iframe class="tweet-frame" data-id="2129934182277357764" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2129934182277357764&amp;dnt=true&amp;theme=light" width="550" height="537" style="height:537px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/_philschmid/status/2129934182277357764" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="vision" data-search="home security camera alerts shai vibe-coded a home security camera setup on it that only sends alerts for meaningful events. shai_alon visual inspection &amp; monitoring">
-  <div class="meta"><span class="chip chip-vision">Visual inspection &amp; monitoring</span><span class="kind">Built with it</span></div>
-  <h3><span class="num">06</span>Home security camera alerts</h3>
-  <p class="sum">Shai vibe-coded a home security camera setup on it that only sends alerts for meaningful events.</p>
-  
-  <div class="embed"><iframe class="tweet-frame" data-id="2130042789648035959" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2130042789648035959&amp;dnt=true&amp;theme=light" width="550" height="615" style="height:615px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/Shai_Alon/status/2130042789648035959" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="content" data-search="youtube video scoring + 5 everyday uses re7&#x27;s article describes an open-source chrome extension (yt decision scout) that scores youtube videos across 16 dimensions with gemini decision 1, and lists five uses. re7_ai content, design &amp; creative pre-filter long content (courses, keynote recordings) so you only watch the top 10% screen raw creator footage for retakes, blur and leaked private info auto-check ai-generated images and videos for garbled text, bad hands or drift low-cost pipeline for support call recordings, comments and expense pdfs a cheap gatekeeper in front of a big model: route easy vs hard, check relevance, guard risky actions">
-  <div class="meta"><span class="chip chip-content">Content, design &amp; creative</span><span class="kind">Built with it</span></div>
-  <h3><span class="num">07</span>YouTube video scoring + 5 everyday uses</h3>
-  <p class="sum">Re7&#x27;s article describes an open-source Chrome extension (YT Decision Scout) that scores YouTube videos across 16 dimensions with Gemini Decision 1, and lists five uses.</p>
-  <ul class="extra"><li>Pre-filter long content (courses, keynote recordings) so you only watch the top 10%</li><li>Screen raw creator footage for retakes, blur and leaked private info</li><li>Auto-check AI-generated images and videos for garbled text, bad hands or drift</li><li>Low-cost pipeline for support call recordings, comments and expense PDFs</li><li>A cheap gatekeeper in front of a big model: route easy vs hard, check relevance, guard risky actions</li></ul>
-  <div class="embed"><iframe class="tweet-frame" data-id="2130109384567205988" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2130109384567205988&amp;dnt=true&amp;theme=light" width="550" height="304" style="height:304px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/Re7_AI/status/2130109384567205988" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="content" data-search="analyze a football championship game michael ran the gemini decision api over the sec championship game (georgia vs texas) using text, audio, images and video, for $0.003. michaelzsguo content, design &amp; creative">
-  <div class="meta"><span class="chip chip-content">Content, design &amp; creative</span><span class="kind">Built with it</span></div>
-  <h3><span class="num">08</span>Analyze a football championship game</h3>
+</article><article class="card" data-cat="media" data-search="analyze a football championship game michael ran the gemini decision api over the sec championship game (georgia vs texas) using text, audio, images and video, for $0.003. michaelzsguo media &amp; video">
+  <div class="meta"><span class="chip chip-media">Media &amp; video</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">02</span>Analyze a football championship game</h3>
   <p class="sum">Michael ran the Gemini Decision API over the SEC Championship game (Georgia vs Texas) using text, audio, images and video, for $0.003.</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2130061036673999220" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2130061036673999220&amp;dnt=true&amp;theme=light" width="550" height="475" style="height:475px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <div class="embed"><iframe class="tweet-frame" data-id="2130061036673999220" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2130061036673999220&amp;dnt=true&amp;theme=light" width="550" height="475" style="height:475px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
   <a class="src" href="https://x.com/Michaelzsguo/status/2130061036673999220" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="content" data-search="ios app that answers about any media amos built an ios/swiftui app with gemini-decision-1 and gemini-3.8-flash that answers questions about text, photos, videos, voice notes, pdfs and a live camera feed. amos_gyamfi content, design &amp; creative">
-  <div class="meta"><span class="chip chip-content">Content, design &amp; creative</span><span class="kind">Built with it</span></div>
-  <h3><span class="num">09</span>iOS app that answers about any media</h3>
-  <p class="sum">Amos built an iOS/SwiftUI app with gemini-decision-1 and gemini-3.8-flash that answers questions about text, photos, videos, voice notes, PDFs and a live camera feed.</p>
+</article><article class="card" data-cat="media" data-search="youtube video scoring + 5 everyday uses re7&#x27;s article describes an open-source chrome extension (yt decision scout) that scores youtube videos across 16 dimensions with gemini decision 1, and lists five uses. re7_ai media &amp; video pre-filter long content (courses, keynote recordings) so you only watch the top 10% screen raw creator footage for retakes, blur and leaked private info auto-check ai-generated images and videos for garbled text, bad hands or drift low-cost pipeline for support call recordings, comments and expense pdfs a cheap gatekeeper in front of a big model: route easy vs hard, check relevance, guard risky actions">
+  <div class="meta"><span class="chip chip-media">Media &amp; video</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">03</span>YouTube video scoring + 5 everyday uses</h3>
+  <p class="sum">Re7&#x27;s article describes an open-source Chrome extension (YT Decision Scout) that scores YouTube videos across 16 dimensions with Gemini Decision 1, and lists five uses.</p>
+  <ul class="extra"><li>Pre-filter long content (courses, keynote recordings) so you only watch the top 10%</li><li>Screen raw creator footage for retakes, blur and leaked private info</li><li>Auto-check AI-generated images and videos for garbled text, bad hands or drift</li><li>Low-cost pipeline for support call recordings, comments and expense PDFs</li><li>A cheap gatekeeper in front of a big model: route easy vs hard, check relevance, guard risky actions</li></ul>
+  <div class="embed"><iframe class="tweet-frame" data-id="2130109384567205988" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2130109384567205988&amp;dnt=true&amp;theme=light" width="550" height="304" style="height:304px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/Re7_AI/status/2130109384567205988" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="vision" data-search="recycling-line sorting test erik tested gemini decision 1 on recycling-line footage against jev and openai&#x27;s decisions api: 76% accuracy vs 72% and 53%, at $0.13 per 1,000 images and ~340 ms median. erik_kokalj visual inspection &amp; quality">
+  <div class="meta"><span class="chip chip-vision">Visual inspection &amp; quality</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">04</span>Recycling-line sorting test</h3>
+  <p class="sum">Erik tested Gemini Decision 1 on recycling-line footage against Jev and OpenAI&#x27;s Decisions API: 76% accuracy vs 72% and 53%, at $0.13 per 1,000 images and ~340 ms median.</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2122267246428827917" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2122267246428827917&amp;dnt=true&amp;theme=light" width="550" height="442" style="height:442px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/amos_gyamfi/status/2122267246428827917" target="_blank" rel="noopener">View on X ↗</a>
+  <div class="embed"><iframe class="tweet-frame" data-id="2121254759453671918" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2121254759453671918&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/erik_kokalj/status/2121254759453671918" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="vision" data-search="screening 40 real-world leaf photos tested gemini decision 1 against jev on 40 messy real-world leaf images; both did well as binary screeners, but their failures surprised the author. flyinghigherai visual inspection &amp; quality">
+  <div class="meta"><span class="chip chip-vision">Visual inspection &amp; quality</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">05</span>Screening 40 real-world leaf photos</h3>
+  <p class="sum">Tested Gemini Decision 1 against Jev on 40 messy real-world leaf images; both did well as binary screeners, but their failures surprised the author.</p>
+  
+  <div class="embed"><iframe class="tweet-frame" data-id="2123747949322620978" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2123747949322620978&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/flyinghigherai/status/2123747949322620978" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="vision" data-search="visual taste judge for design evals building a visual taste benchmark and judge: gemini decision 1 gives opus 5.5-level judgement at a fraction of the price, and takes video, so recorded ui interactions can be evaluated cheaply. trashpandaemoji visual inspection &amp; quality">
+  <div class="meta"><span class="chip chip-vision">Visual inspection &amp; quality</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">06</span>Visual taste judge for design evals</h3>
+  <p class="sum">Building a visual taste benchmark and judge: Gemini Decision 1 gives Opus 5.5-level judgement at a fraction of the price, and takes video, so recorded UI interactions can be evaluated cheaply.</p>
+  
+  <div class="embed"><iframe class="tweet-frame" data-id="2129782489740722485" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2129782489740722485&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/trashpandaemoji/status/2129782489740722485" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="games" data-search="autonomous prince of persia player antigravity plays 1989 prince of persia on its own: gemini decisions api picks the next action from a fog-of-war map built on the fly, while a controller sends the keystrokes. cleared levels 1 and 2. macsdev games &amp; interactive worlds">
+  <div class="meta"><span class="chip chip-games">Games &amp; interactive worlds</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">07</span>Autonomous Prince of Persia player</h3>
+  <p class="sum">Antigravity plays 1989 Prince of Persia on its own: Gemini Decisions API picks the next action from a fog-of-war map built on the fly, while a controller sends the keystrokes. Cleared levels 1 and 2.</p>
+  
+  <div class="embed"><iframe class="tweet-frame" data-id="2127582035955085666" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2127582035955085666&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/macsdev/status/2127582035955085666" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="games" data-search="maze-game navigation benchmark ran gemini decision 1 on a maze game with the same config as openai&#x27;s decision model: near-perfect actions, completed the map within target and beat oai decision, about 15 ms slower per action. izayoiyugen games &amp; interactive worlds">
+  <div class="meta"><span class="chip chip-games">Games &amp; interactive worlds</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">08</span>Maze-game navigation benchmark</h3>
+  <p class="sum">Ran Gemini Decision 1 on a maze game with the same config as OpenAI&#x27;s decision model: near-perfect actions, completed the map within target and beat OAI Decision, about 15 ms slower per action.</p>
+  
+  <div class="embed"><iframe class="tweet-frame" data-id="2125454676959326625" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2125454676959326625&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/izayoiyugen/status/2125454676959326625" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="games" data-search="ui overlays in a genie 4 world-model demo thorsten (google) shares the reactor team&#x27;s genie 4 demo, which uses the gemini decisions api to overlay ui based on the visual world state. thorwebdev games &amp; interactive worlds">
+  <div class="meta"><span class="chip chip-games">Games &amp; interactive worlds</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">09</span>UI overlays in a Genie 4 world-model demo</h3>
+  <p class="sum">Thorsten (Google) shares the Reactor team&#x27;s Genie 4 demo, which uses the Gemini Decisions API to overlay UI based on the visual world state.</p>
+  
+  <div class="embed"><iframe class="tweet-frame" data-id="2123468971038908912" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2123468971038908912&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/thorwebdev/status/2123468971038908912" target="_blank" rel="noopener">View on X ↗</a>
 </article><article class="card" data-cat="content" data-search="evolve pixel art out of noise (genopix) dan built genopix: procedural code mutates 1-bit pixels, and gemini decision 1 picks which version looks most meaningful, with zero image generation. dcmotz content, design &amp; creative">
   <div class="meta"><span class="chip chip-content">Content, design &amp; creative</span><span class="kind">Built with it</span></div>
   <h3><span class="num">10</span>Evolve pixel art out of noise (GenoPix)</h3>
   <p class="sum">Dan built GenoPix: procedural code mutates 1-bit pixels, and Gemini Decision 1 picks which version looks most meaningful, with zero image generation.</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2127836187067052230" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2127836187067052230&amp;dnt=true&amp;theme=light" width="550" height="682" style="height:682px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <div class="embed"><iframe class="tweet-frame" data-id="2127836187067052230" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2127836187067052230&amp;dnt=true&amp;theme=light" width="550" height="682" style="height:682px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
   <a class="src" href="https://x.com/dcmotz/status/2127836187067052230" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="content" data-search="rapid design flows in stitch stitch by google tested the decisions api for early design work; a new rapid design experiment goes from a rough prompt to a clickable multi-screen flow in about 5 seconds. stitchbygoogle content, design &amp; creative">
-  <div class="meta"><span class="chip chip-content">Content, design &amp; creative</span><span class="kind">From Google</span></div>
-  <h3><span class="num">11</span>Rapid design flows in Stitch</h3>
-  <p class="sum">Stitch by Google tested the Decisions API for early design work; a new rapid design experiment goes from a rough prompt to a clickable multi-screen flow in about 5 seconds.</p>
+</article><article class="card" data-cat="content" data-search="ios app that answers about any media amos built an ios/swiftui app with gemini-decision-1 and gemini-3.8-flash that answers questions about text, photos, videos, voice notes, pdfs and a live camera feed. amos_gyamfi content, design &amp; creative">
+  <div class="meta"><span class="chip chip-content">Content, design &amp; creative</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">11</span>iOS app that answers about any media</h3>
+  <p class="sum">Amos built an iOS/SwiftUI app with gemini-decision-1 and gemini-3.8-flash that answers questions about text, photos, videos, voice notes, PDFs and a live camera feed.</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2120594316255170726" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2120594316255170726&amp;dnt=true&amp;theme=light" width="550" height="735" style="height:735px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/stitchbygoogle/status/2120594316255170726" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="routing" data-search="semantic router for ai coding clients work flow uses decisions as a sub-100 ms router: batched yes/no to activate up to 100 candidate skills, confidence-gated matching of captured ideas to up to 250 repos, and workflow + lead-client routing in one call. luoloong agent routing &amp; orchestration">
+  <div class="embed"><iframe class="tweet-frame" data-id="2122267246428827917" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2122267246428827917&amp;dnt=true&amp;theme=light" width="550" height="442" style="height:442px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/amos_gyamfi/status/2122267246428827917" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="content" data-search="live salesforce screen builder built a prototype that draws salesforce screens in their own design system while the client talks: gemini decisions picks which pieces go in, a fixed layout draws them, and each instruction shows up in 1.5 s. jonileiva95 content, design &amp; creative">
+  <div class="meta"><span class="chip chip-content">Content, design &amp; creative</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">12</span>Live Salesforce screen builder</h3>
+  <p class="sum">Built a prototype that draws Salesforce screens in their own design system while the client talks: Gemini Decisions picks which pieces go in, a fixed layout draws them, and each instruction shows up in 1.5 s.</p>
+  
+  <div class="embed"><iframe class="tweet-frame" data-id="2129027553860137252" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2129027553860137252&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/jonileiva95/status/2129027553860137252" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="content" data-search="character-consistency judge for a story generator guillaume laforge replaced his llm-as-judge with gemini-decision-1 as a multimodal decision-model judge, refreshing his sci-fi story generator with a pipeline for character consistency. glaforge content, design &amp; creative">
+  <div class="meta"><span class="chip chip-content">Content, design &amp; creative</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">13</span>Character-consistency judge for a story generator</h3>
+  <p class="sum">Guillaume Laforge replaced his LLM-as-judge with gemini-decision-1 as a multimodal decision-model judge, refreshing his Sci-Fi story generator with a pipeline for character consistency.</p>
+  
+  <div class="embed"><iframe class="tweet-frame" data-id="2124893969318658333" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2124893969318658333&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/glaforge/status/2124893969318658333" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="routing" data-search="smart router: semantic model routing integrated gemini decisions into smart router for low-cost semantic routing across gemini and openai-compatible endpoints. on 20 adversarial prompts it picked right 19/20 (95%) at 212 ms, vs 17/20 for generative json routing at 752 ms and 2/20 for static rules. davenportjw agent routing &amp; orchestration">
   <div class="meta"><span class="chip chip-routing">Agent routing &amp; orchestration</span><span class="kind">Built with it</span></div>
-  <h3><span class="num">12</span>Semantic router for AI coding clients</h3>
-  <p class="sum">Work Flow uses Decisions as a sub-100 ms router: batched yes/no to activate up to 100 candidate skills, confidence-gated matching of captured ideas to up to 250 repos, and workflow + lead-client routing in one call.</p>
+  <h3><span class="num">14</span>Smart Router: semantic model routing</h3>
+  <p class="sum">Integrated Gemini Decisions into Smart Router for low-cost semantic routing across Gemini and OpenAI-compatible endpoints. On 20 adversarial prompts it picked right 19/20 (95%) at 212 ms, vs 17/20 for generative JSON routing at 752 ms and 2/20 for static rules.</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2129864062121185326" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2129864062121185326&amp;dnt=true&amp;theme=light" width="550" height="1071" style="height:1071px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/Luoloong/status/2129864062121185326" target="_blank" rel="noopener">View on X ↗</a>
+  <div class="embed"><iframe class="tweet-frame" data-id="2121280899048444033" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2121280899048444033&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/davenportjw/status/2121280899048444033" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="routing" data-search="multimodal python model router karl weinmeister built a multimodal python router on the decisions api: ~300 ms router hops with 0 output tokens, 7× faster than prompting flash-lite, and ~40% lower spend with tail-risk routing. kweinmeister agent routing &amp; orchestration">
+  <div class="meta"><span class="chip chip-routing">Agent routing &amp; orchestration</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">15</span>Multimodal Python model router</h3>
+  <p class="sum">Karl Weinmeister built a multimodal Python router on the Decisions API: ~300 ms router hops with 0 output tokens, 7× faster than prompting Flash-Lite, and ~40% lower spend with tail-risk routing.</p>
+  
+  <div class="embed"><iframe class="tweet-frame" data-id="2122496857892917521" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2122496857892917521&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/kweinmeister/status/2122496857892917521" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="routing" data-search="skill and workflow router for ai coding (work flow) wired gemini decisions into work flow, a local-first control plane for multi-ai coding: on-demand recall of the right skill.md, picking the workflow template and lead ai client, and auto-filing new ideas into the right repo. luoloong agent routing &amp; orchestration">
+  <div class="meta"><span class="chip chip-routing">Agent routing &amp; orchestration</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">16</span>Skill and workflow router for AI coding (Work Flow)</h3>
+  <p class="sum">Wired Gemini Decisions into Work Flow, a local-first control plane for multi-AI coding: on-demand recall of the right SKILL.md, picking the workflow template and lead AI client, and auto-filing new ideas into the right repo.</p>
+  
+  <div class="embed"><iframe class="tweet-frame" data-id="2129487279702065304" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2129487279702065304&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/Luoloong/status/2129487279702065304" target="_blank" rel="noopener">View on X ↗</a>
 </article><article class="card" data-cat="routing" data-search="skill-fit decision router surendran built a decision router that pulls skills from #airegistry and scores how well each fits the job with gemini-decision-1, hooked into antigravity. surendranb agent routing &amp; orchestration">
   <div class="meta"><span class="chip chip-routing">Agent routing &amp; orchestration</span><span class="kind">Built with it</span></div>
-  <h3><span class="num">13</span>Skill-fit decision router</h3>
+  <h3><span class="num">17</span>Skill-fit decision router</h3>
   <p class="sum">Surendran built a decision router that pulls skills from #airegistry and scores how well each fits the job with gemini-decision-1, hooked into Antigravity.</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2122180974746415568" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2122180974746415568&amp;dnt=true&amp;theme=light" width="550" height="748" style="height:748px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <div class="embed"><iframe class="tweet-frame" data-id="2122180974746415568" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2122180974746415568&amp;dnt=true&amp;theme=light" width="550" height="748" style="height:748px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
   <a class="src" href="https://x.com/surendranb/status/2122180974746415568" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="routing" data-search="natural-language router over 250 app routes kuro&#x27;s article rebuilds a spotlight-style router for 250 deep links with the decisions api, using calibrated confidence to auto-navigate, show a disambiguation card, or block off-topic chatter. dailu4uf agent routing &amp; orchestration">
-  <div class="meta"><span class="chip chip-routing">Agent routing &amp; orchestration</span><span class="kind">Built with it</span></div>
-  <h3><span class="num">14</span>Natural-language router over 250 app routes</h3>
-  <p class="sum">Kuro&#x27;s article rebuilds a Spotlight-style router for 250 deep links with the Decisions API, using calibrated confidence to auto-navigate, show a disambiguation card, or block off-topic chatter.</p>
-  
-  <div class="embed"><iframe class="tweet-frame" data-id="2129926452447793226" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2129926452447793226&amp;dnt=true&amp;theme=light" width="550" height="209" style="height:209px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/DAILU4uf/status/2129926452447793226" target="_blank" rel="noopener">View on X ↗</a>
 </article><article class="card" data-cat="routing" data-search="route tasks to the right agent exx swapped the jev router in a grok bot fleet for gemini decisions: on 43 routing cases gemini was right 74% of the time vs jev&#x27;s 58% (not statistically significant, p=0.065). exxoooz agent routing &amp; orchestration">
   <div class="meta"><span class="chip chip-routing">Agent routing &amp; orchestration</span><span class="kind">Built with it</span></div>
-  <h3><span class="num">15</span>Route tasks to the right agent</h3>
+  <h3><span class="num">18</span>Route tasks to the right agent</h3>
   <p class="sum">Exx swapped the Jev router in a Grok Bot fleet for Gemini Decisions: on 43 routing cases Gemini was right 74% of the time vs Jev&#x27;s 58% (not statistically significant, p=0.065).</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2129807532353081448" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2129807532353081448&amp;dnt=true&amp;theme=light" width="550" height="285" style="height:285px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <div class="embed"><iframe class="tweet-frame" data-id="2129807532353081448" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2129807532353081448&amp;dnt=true&amp;theme=light" width="550" height="285" style="height:285px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
   <a class="src" href="https://x.com/exxoooz/status/2129807532353081448" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="routing" data-search="cheaper multi-agent review step shoko offloaded part of the /swarm review step to the gemini decisions api and found it much faster and cheaper. shoko99211363 agent routing &amp; orchestration">
+</article><article class="card" data-cat="routing" data-search="natural-language router over 250 app routes kuro rebuilt a spotlight-style router for 250 deep links with the decisions api: from a 9,079-token full scan down to ~590 input tokens and 0 output tokens, with high-risk confirmation still blocked in 1,141 ms. dailu4uf agent routing &amp; orchestration">
   <div class="meta"><span class="chip chip-routing">Agent routing &amp; orchestration</span><span class="kind">Built with it</span></div>
-  <h3><span class="num">16</span>Cheaper multi-agent review step</h3>
-  <p class="sum">Shoko offloaded part of the /swarm review step to the Gemini Decisions API and found it much faster and cheaper.</p>
+  <h3><span class="num">19</span>Natural-language router over 250 app routes</h3>
+  <p class="sum">Kuro rebuilt a Spotlight-style router for 250 deep links with the Decisions API: from a 9,079-token full scan down to ~590 input tokens and 0 output tokens, with high-risk confirmation still blocked in 1,141 ms.</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2121620460232458655" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2121620460232458655&amp;dnt=true&amp;theme=light" width="550" height="672" style="height:672px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/Shoko99211363/status/2121620460232458655" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="docs" data-search="text + vision qa benchmark odraiv benchmarked gemini decision 1 on ~460 production items (text + vision qa) for $0.17 total: 95.6% on fact contradiction, 92% parity with opus on image qa at $0.00013/image, 100% top-3 recall on duplicate articles. odraivk documents, support &amp; business ops">
-  <div class="meta"><span class="chip chip-docs">Documents, support &amp; business ops</span><span class="kind">Built with it</span></div>
-  <h3><span class="num">17</span>Text + vision QA benchmark</h3>
+  <div class="embed"><iframe class="tweet-frame" data-id="2129991832285356162" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2129991832285356162&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/DAILU4uf/status/2129991832285356162" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="docs" data-search="text + vision qa benchmark odraiv benchmarked gemini decision 1 on ~460 production items (text + vision qa) for $0.17 total: 95.6% on fact contradiction, 92% parity with opus on image qa at $0.00013/image, 100% top-3 recall on duplicate articles. odraivk support, docs &amp; business ops">
+  <div class="meta"><span class="chip chip-docs">Support, docs &amp; business ops</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">20</span>Text + vision QA benchmark</h3>
   <p class="sum">Odraiv benchmarked Gemini Decision 1 on ~460 production items (text + vision QA) for $0.17 total: 95.6% on fact contradiction, 92% parity with Opus on image QA at $0.00013/image, 100% top-3 recall on duplicate articles.</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2130010086114545669" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2130010086114545669&amp;dnt=true&amp;theme=light" width="550" height="518" style="height:518px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <div class="embed"><iframe class="tweet-frame" data-id="2130010086114545669" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2130010086114545669&amp;dnt=true&amp;theme=light" width="550" height="518" style="height:518px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
   <a class="src" href="https://x.com/OdraivK/status/2130010086114545669" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="docs" data-search="ecommerce yes-or-no checks dan devries: most ecommerce ai work is yes-or-no calls, like whether a listing meets policy, whether a return photo shows damage, or whether an image matches the sku. danieljdevries documents, support &amp; business ops">
-  <div class="meta"><span class="chip chip-docs">Documents, support &amp; business ops</span><span class="kind">Idea / planned</span></div>
-  <h3><span class="num">18</span>Ecommerce yes-or-no checks</h3>
-  <p class="sum">Dan DeVries: most ecommerce AI work is yes-or-no calls, like whether a listing meets policy, whether a return photo shows damage, or whether an image matches the SKU.</p>
+</article><article class="card" data-cat="docs" data-search="sort 1,000 customer whatsapp messages walkthrough build that sorts customer whatsapp messages (is it a complaint? billing, delivery or other? how upset, 0–3?) with gemini-decision-1 and sends low-confidence ones to a human; estimates ~17 cents for 1,000 messages. the_donsie support, docs &amp; business ops">
+  <div class="meta"><span class="chip chip-docs">Support, docs &amp; business ops</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">21</span>Sort 1,000 customer WhatsApp messages</h3>
+  <p class="sum">Walkthrough build that sorts customer WhatsApp messages (is it a complaint? billing, delivery or other? how upset, 0–3?) with gemini-decision-1 and sends low-confidence ones to a human; estimates ~17 cents for 1,000 messages.</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2120630470769856605" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2120630470769856605&amp;dnt=true&amp;theme=light" width="550" height="697" style="height:697px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/danieljdevries/status/2120630470769856605" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="roundups" data-search="10 practical use cases (grok&#x27;s list) asked for 10 use cases, @grok listed these: grok use-case roundups route support tickets to the right queue from text/email flag damaged products from photos or unboxing videos score call recordings for customer sentiment or compliance validate invoice details or extract po numbers from pdfs detect safety issues (fire, hazards) in security video clips choose the best tool or model for an agent turn run parallel policy checks on user-uploaded media grade content quality or severity on a rubric assess insurance claims using photos + documents together filter or rank user-generated video/audio for moderation">
-  <div class="meta"><span class="chip chip-roundups">Use-case roundups</span><span class="kind">List of use cases</span></div>
-  <h3><span class="num">19</span>10 practical use cases (Grok&#x27;s list)</h3>
-  <p class="sum">Asked for 10 use cases, @grok listed these:</p>
-  <ul class="extra"><li>Route support tickets to the right queue from text/email</li><li>Flag damaged products from photos or unboxing videos</li><li>Score call recordings for customer sentiment or compliance</li><li>Validate invoice details or extract PO numbers from PDFs</li><li>Detect safety issues (fire, hazards) in security video clips</li><li>Choose the best tool or model for an agent turn</li><li>Run parallel policy checks on user-uploaded media</li><li>Grade content quality or severity on a rubric</li><li>Assess insurance claims using photos + documents together</li><li>Filter or rank user-generated video/audio for moderation</li></ul>
-  <div class="embed"><iframe class="tweet-frame" data-id="2129831701824111035" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2129831701824111035&amp;dnt=true&amp;theme=light" width="550" height="491" style="height:491px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/grok/status/2129831701824111035" target="_blank" rel="noopener">View on X ↗</a>
-</article><article class="card" data-cat="roundups" data-search="core use cases: filtering, routing, ranking, judging richard seroter points to guillaume laforge&#x27;s post outlining the core decision-model use cases: filtering, routing, ranking and judging. rseroter use-case roundups">
-  <div class="meta"><span class="chip chip-roundups">Use-case roundups</span><span class="kind">List of use cases</span></div>
-  <h3><span class="num">20</span>Core use cases: filtering, routing, ranking, judging</h3>
-  <p class="sum">Richard Seroter points to Guillaume Laforge&#x27;s post outlining the core decision-model use cases: filtering, routing, ranking and judging.</p>
+  <div class="embed"><iframe class="tweet-frame" data-id="2121649359708209592" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2121649359708209592&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/The_Donsie/status/2121649359708209592" target="_blank" rel="noopener">View on X ↗</a>
+</article><article class="card" data-cat="docs" data-search="bookkeeper for coding agents guide to setting up gemini decision 1 as a “bookkeeper” that takes bookkeeping-style record-keeping load off a frontier coding agent. adamm285 support, docs &amp; business ops">
+  <div class="meta"><span class="chip chip-docs">Support, docs &amp; business ops</span><span class="kind">Built with it</span></div>
+  <h3><span class="num">22</span>Bookkeeper for coding agents</h3>
+  <p class="sum">Guide to setting up Gemini Decision 1 as a “Bookkeeper” that takes bookkeeping-style record-keeping load off a frontier coding agent.</p>
   
-  <div class="embed"><iframe class="tweet-frame" data-id="2129986743348900059" title="Post on X" loading="lazy" src="https://platform.twitter.com/embed/Tweet.html?id=2129986743348900059&amp;dnt=true&amp;theme=light" width="550" height="516" style="height:516px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
-  <a class="src" href="https://x.com/rseroter/status/2129986743348900059" target="_blank" rel="noopener">View on X ↗</a>
+  <div class="embed"><iframe class="tweet-frame" data-id="2129348927467970997" title="Post on X" src="https://platform.twitter.com/embed/Tweet.html?id=2129348927467970997&amp;dnt=true&amp;theme=light" width="550" height="700" style="height:700px" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true"></iframe></div>
+  <a class="src" href="https://x.com/adamm285/status/2129348927467970997" target="_blank" rel="noopener">View on X ↗</a>
 </article>
   </div>
   <p id="none">No use cases match that search.</p>
