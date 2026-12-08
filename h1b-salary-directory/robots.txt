@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://peterw.github.io/herbi-images/h1b-salary-directory/sitemap.xml
